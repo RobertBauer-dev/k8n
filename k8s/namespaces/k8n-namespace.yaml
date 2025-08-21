@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: k8n-learning
+  labels:
+    name: k8n-learning
+    purpose: learning
+    environment: development
+  annotations:
+    description: "Namespace für das K8N Kubernetes Learning Projekt"

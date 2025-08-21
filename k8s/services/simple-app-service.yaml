@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: k8n-simple-app-service
+  namespace: k8n-learning
+  labels:
+    app: k8n-simple-app
+    component: service
+spec:
+  type: ClusterIP
+  ports:
+  - port: 80
+    targetPort: 3000
+    protocol: TCP
+    name: http
+  selector:
+    app: k8n-simple-app
+  sessionAffinity: None
